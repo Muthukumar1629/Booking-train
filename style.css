@@ -1,0 +1,365 @@
+body {
+      scroll-behavior: smooth;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?train,railway') no-repeat center center/cover;
+      color: blue;
+      padding: 90px 0;
+      position: relative;
+      top: -70px;;
+      text-align: center;
+    }
+    img{
+        width: 80%;
+        height: 500px;
+    }
+    video{
+         width: 80%;
+        height: 500px;
+    }
+    .b1{
+        font-size: 30px;
+        font-style: italic;
+        color: #0d6efd;
+        margin-top: 30px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .footer {
+      background-color: #343a40;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    .counter {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #198754;
+    }
+    .feature-icon {
+      font-size: 3rem;
+    }
+     #a1:hover{
+           box-shadow: 5px 5px 0 0 salmon;
+           background-color: #198754;
+           
+    }
+    label{
+        color: #0d6efd;
+        font-size: 20px;
+    }
+   .card-body:hover{
+    background-color: #343a40;
+    cursor: pointer;
+    
+   } 
+   .card{
+        box-shadow: 7px 7px 7px 7px white;
+   }
+   #r1:hover{
+    cursor: pointer;
+    background-color: #070707;
+    color:#447fd6;
+    font-style: oblique;
+    border: 5px groove yellow;
+    font-size: 30px;
+  
+   }
+    #r2:hover{
+    cursor: pointer;
+    background-color: #070707;
+    color:rgb(83, 245, 245);
+    font-style: oblique;
+    border: 5px dotted red;
+    font-size: 30px;
+   }
+    #r3:hover{
+    cursor: pointer;
+    background-color: #070707;
+    color:rgb(147, 240, 55);
+    font-style: oblique;
+    border: 5px double purple;
+    font-size: 30px;
+   }
+   .f1{
+    position: relative;
+    left: 30%;
+    bottom: 50px;
+    white-space: nowrap;
+   }
+   .r1{
+    animation-name: num;  
+    animation-duration: 30s;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+   }
+   @keyframes num{
+    0%{
+      transform: translate(0,0);
+    }
+    10%{
+      transform: translate(0,50px);
+    }
+    20%{
+      transform: translate(0,100px);
+    }
+    30%{
+      transform: translate(0,150px);
+    }
+    40%{
+      transform: translate(0,200px);
+    }
+    50%{
+      transform: translate(0,250px);
+    }
+    60%{
+      transform: translate(0,300px);
+    }
+
+    70%{
+      transform: translate(0,350px);
+    }
+    80%{
+      transform: translate(0,400px);
+    }
+    90%{
+      transform: translate(0,480px);
+    }
+    100%{
+      transform: translate(0,550px);
+    }
+
+   }
+   
+.seatBox{
+  width:42px;
+  height:42px;
+  background:#0d6efd;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:6px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.seatBox:hover{
+  transform:scale(1.1);
+}
+
+.seatBox.selected{
+  background:#198754;
+}
+
+.seatBox.booked{
+  background:#6c757d;
+  cursor:not-allowed;
+}
+/* ===============================
+   RESPONSIVE MEDIA QUERIES
+   =============================== */
+
+/* ---------- Large Desktop (1200px+) ---------- */
+@media (min-width: 1200px) {
+  img, video {
+    width: 80%;
+    height: 500px;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .b1 {
+    font-size: 30px;
+  }
+
+  #coachBooking .container {
+    width: 45% !important;
+  }
+}
+
+/* ---------- Laptop (992px – 1199px) ---------- */
+@media (max-width: 1199px) {
+  img, video {
+    width: 90%;
+    height: 420px;
+  }
+
+  .hero {
+    padding: 70px 0;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  #coachBooking .container {
+    width: 60% !important;
+  }
+}
+
+/* ---------- Tablet (768px – 991px) ---------- */
+@media (max-width: 991px) {
+  img, video {
+    width: 100%;
+    height: 360px;
+  }
+
+  .hero {
+    top: -40px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .b1 {
+    font-size: 22px;
+  }
+
+  .f1 {
+    left: 20%;
+    font-size: 18px;
+  }
+   
+
+
+  #coachBooking .container {
+    width: 80% !important;
+  }
+
+  .seatBox {
+    width: 40px;
+    height: 40px;
+    font-size: 14px;
+  }
+}
+
+/* ---------- Mobile (≤ 576px) ---------- */
+@media (max-width: 576px) {
+  img, video {
+    width: 100%;
+    height: 220px;
+  }
+
+  .hero {
+    padding: 50px 0;
+    top: -20px;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .b1 {
+    font-size: 18px;
+  }
+
+  label {
+    font-size: 16px;
+  }
+
+  .counter {
+    font-size: 1.8rem;
+  }
+
+  .feature-icon {
+    font-size: 2.2rem;
+  }
+
+  .f1 {
+    font-size: 14px;
+    position: relative;
+    right: 500px;
+  }
+  
+  #trains .card-body {
+    position: relative;
+    padding: 0;
+  }
+
+  /* Image full size */
+  #q1,
+  #q2,
+  #q3 {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover;
+    filter: brightness(65%);
+  }
+
+  /* Text overlay ON image */
+  #trains .card-body > div {
+    position: absolute;
+    bottom: 40px;
+    left: 15px;
+    right: 15px;
+    color: white;
+  }
+
+  /* Text size adjustments */
+  #trains h5 {
+    font-size: 16px;
+  }
+
+  #trains p {
+    font-size: 13px;
+    margin: 2px 0;
+  }
+
+  /* Book Now as TEXT */
+  #trains button {
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    background: none !important;
+    border: none !important;
+    color: #0d6efd;
+    font-weight: bold;
+    padding: 0;
+  }
+}
+ 
+.f1 {
+    position: relative;
+    bottom: 0;
+    font-size: 14px;
+    margin: 8px 0;
+  }
+
+  /* Train icon animation adjust */
+  .r1 {
+    width: 32px !important;
+    height: 32px !important;
+    margin-left: -14px;
+    animation-duration: 20s;
+  }
+
+  /* Stop animation overflow */
+  #tracker {
+    overflow: hidden;
+  }
+  #coachBooking .container {
+    width: 95% !important;
+  }
+
+  /* Seats fit mobile */
+  .seatBox {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
+  }
+
+  #seatArea .d-flex {
+    gap: 8px !important;
+  }
+
+  .footer p {
+    font-size: 14px;
+  }
+
